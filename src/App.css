@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 /* Animation of Journey */
 @keyframes fadeSlide {
@@ -19,4 +26,12 @@
 
 body {
   font-family: 'JetBrains Mono', monospace;
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: #111827;
+}
+
+#root {
+  min-height: 100vh;
 }

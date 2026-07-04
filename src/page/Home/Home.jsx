@@ -17,129 +17,104 @@ function Home() {
   return (
     <div>
       <header
-        className="relative z-10 flex flex-row justify-evenly items-center text-white mt-25 mb-42 h-96 px-37"
+        className="relative z-10 mt-10 flex flex-col-reverse items-center justify-center gap-8 px-4 py-12 text-white sm:px-6 sm:py-16 lg:mt-24 lg:flex-row lg:justify-evenly lg:gap-12 lg:px-10 lg:py-20 xl:px-20"
         id="home"
       >
-        <div>
-          <h1 className="text-8xl font-light mb-4 z-10">
+        <div className="max-w-2xl text-center lg:text-left">
+          <h1 className="z-10 mb-4 text-5xl font-light leading-tight sm:text-6xl lg:text-8xl">
             Hello!, I'm<br></br>
-            <span className="font-medium z-100">Julian</span>
+            <span className="font-medium">Julian</span>
           </h1>
-          <p className="text-lg text-gray-700 w-3/4">
-            A Student from Surabaya State University, majoring in Informatics
-            Engineering. <br></br>Passionate in Development world
+          <p className="mx-auto max-w-xl text-justify text-gray-300 sm:text-lg lg:mx-0">
+            Full time student from Surabaya State University, majoring in Informatics
+            Engineering. Passionate in Software Development.
           </p>
           <a
-            className="text-gray-400 mt-4 inline-block hover:underline"
+            className="mt-4 inline-block text-gray-400 hover:underline"
             href="https://drive.google.com/file/d/14KpT7TqYUbBTEiovWpuBw2Cnj0TkpV2O/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
           >
             <h3>See my CV here ↗</h3>
           </a>
-          <div className="relative z-10 flex flex-row space-x-6 mt-5">
-            <button className="hover:cursor-pointer hover:bg-red-500 border-2 border-red-500 text-white py-2 px-4 rounded-md">
+          <div className="relative z-10 mt-5 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
+            <button className="rounded-md border-2 border-red-500 px-4 py-2 text-white transition duration-300 hover:cursor-pointer hover:bg-red-500">
               <Link to="/about">Get to know more about me</Link>
             </button>
-            <button className="hover:cursor-pointer hover:bg-red-500 border-2 border-red-500 text-white py-2 px-4 rounded-md">
+            <button className="rounded-md border-2 border-red-500 px-4 py-2 text-white transition duration-300 hover:cursor-pointer hover:bg-red-500">
               <Link to="/contact">Contact me</Link>
             </button>
           </div>
         </div>
         <div>
-          <div className="w-60 h-100 bg-gray-900 border-5 border-red-500 rounded-full hover:scale-105 transform transition duration-300 shadow-xl shadow-red-500/50">
+          <div className="h-72 w-48 rounded-full border-4 border-red-500 bg-gray-900 shadow-xl shadow-red-500/50 transition duration-300 hover:scale-105 sm:h-80 sm:w-56 lg:h-100 lg:w-60">
             <img
               src={mygambar}
               alt="My Photo"
-              className="w-full h-full rounded-full object-cover"
+              className="h-full w-full rounded-full object-cover"
             />
           </div>
         </div>
       </header>
 
-      <div className="px-40 mb-40">
+      <div className="mb-20 px-4 sm:px-6 lg:px-10 xl:px-20">
         <div className="flex flex-col items-start">
-          <h3 className="text-white">Full-stack</h3>
-          <h1 className="text-white font-bold text-4xl">Projects</h1>
-          <p className="text-white">Also latest</p>
+          <h3 className="text-white">Latest</h3>
+          <h1 className="text-4xl font-bold text-white">Projects</h1>
           <hr></hr>
-          <div className="relative z-10 flex flex-row justify-between items-center w-full mt-2 mb-3 text-white">
-            <div className="bg-red-500 w-20 h-1 mt-2"></div>
-            <p className="hover:text-gray-400 hover:cursor-pointer">
+          <div className="relative z-10 mb-3 mt-2 flex w-full flex-row items-center justify-between text-white">
+            <div className="mt-2 h-1 w-20 bg-red-500"></div>
+            <p className="hover:cursor-pointer hover:text-red-500">
               <Link to="/projects">Show All</Link>
             </p>
           </div>
         </div>
 
-        <div className="grid grid-cols-2 gap-6 mt-6 text-white">
-          <div className="bg-gray-800 rounded-lg overflow-hidden hover:scale-105 transform transition duration-300">
+        <div className="mt-6 grid grid-cols-1 gap-6 text-white md:grid-cols-2">
+          <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
             <div className="relative hover:cursor-pointer">
               <a href="https://github.com/Mhmd7uLL/siakadu">
-                <img src={siakadu} className="w-full h-auto" />
-                <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-4">
-                  <h4 className="font-bold text-white mb-2">
-                    Academic System (Siakadu)
+                <img src={siakadu} className="h-auto w-full" />
+                <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
+                  <h4 className="mb-2 font-bold text-white">
+                    Sistem Akademik (SIAKAD)
                   </h4>
-                  <div className="flex space-x-2">
-                    <img
-                    src={js}
-                    alt="JavaScript"
-                    className="w-10 h-10"
-                    ></img>
-                    <img src={rt} alt="React" className="w-10 h-10"></img>
-                    <img src={bs} alt="Bootstrap" className="w-10 h-10"></img>
-                    <img
-                      src={node}
-                      alt="Node"
-                      className="w-10 h-10"
-                    ></img>
-                    <img src={ex} alt="Express" className="w-10 h-10"></img>
-                    <img src={docker} alt="Docker" className="w-10 h-10"></img>
-                    <img
-                      src={postgre}
-                      alt="PostgreSQL"
-                      className="w-10 h-10"
-                    ></img>
+                  <div className="flex flex-wrap gap-2">
+                    <img src={js} alt="JavaScript" className="h-10 w-10"></img>
+                    <img src={rt} alt="React" className="h-10 w-10"></img>
+                    <img src={bs} alt="Bootstrap" className="h-10 w-10"></img>
+                    <img src={node} alt="Node" className="h-10 w-10"></img>
+                    <img src={ex} alt="Express" className="h-10 w-10"></img>
+                    <img src={docker} alt="Docker" className="h-10 w-10"></img>
+                    <img src={postgre} alt="PostgreSQL" className="h-10 w-10"></img>
                   </div>
-                  <p className="text-gray-200 text-sm">
-                    Academic Information System for University students. Project
+                  <p className="mt-2 text-sm text-gray-200">
+                    Academic Information System. Final Term Project
                     that i made with my team. Also my role as Frontend.
                   </p>
                 </div>
               </a>
             </div>
           </div>
-          <div className="bg-gray-800 rounded-lg overflow-hidden hover:scale-105 transform transition duration-300">
-                        <div className="relative hover:cursor-pointer">
-                          <a href="https://github.com/Mhmd7uLL/catatan-belanja">
-                            <img src={catatB} className="w-full h-auto" />
-                            <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-4">
-                              <h4 className="font-bold text-white mb-2">Catatan Belanja</h4>
-                              <div className="flex space-x-2">
-                                <img
-                                  src={js}
-                                  alt="JavaScript"
-                                  className="w-10 h-10"
-                                ></img>
-                                <img src={rt} alt="React" className="w-10 h-10"></img>
-                                <img
-                                  src={node}
-                                  alt="NodeJS"
-                                  className="w-10 h-10"
-                                ></img>
-                                <img
-                                  src={ex}
-                                  alt="NodeJS"
-                                  className="w-10 h-10"
-                                ></img>
-                              </div>
-                              <p className="text-gray-200 text-sm">
-                                Simple shopping list. It's basically just the frontend, but I added simple backend server.
-                              </p>
-                            </div>
-                          </a>
-                        </div>
-                      </div>
+          <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
+            <div className="relative hover:cursor-pointer">
+              <a href="https://github.com/Mhmd7uLL/catatan-belanja">
+                <img src={catatB} className="h-auto w-full" />
+                <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
+                  <h4 className="mb-2 font-bold text-white">Catatan Belanja</h4>
+                  <div className="flex flex-wrap gap-2">
+                    <img src={js} alt="JavaScript" className="h-10 w-10"></img>
+                    <img src={rt} alt="React" className="h-10 w-10"></img>
+                    <img src={node} alt="NodeJS" className="h-10 w-10"></img>
+                    <img src={ex} alt="NodeJS" className="h-10 w-10"></img>
+                  </div>
+                  <p className="mt-2 text-sm text-gray-200">
+                    Simple shopping list. It's basically just the frontend, but I added simple backend server.
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>

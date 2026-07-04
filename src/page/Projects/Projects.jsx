@@ -26,161 +26,121 @@ import catatB from "../../assets/catatan.png";
 function Projects() {
   return (
     <div>
-      <div className="mt-30 px-40" id="tech-stack">
+      <div className="mt-16 px-4 sm:px-6 lg:mt-30 lg:px-10 xl:px-20" id="tech-stack">
         <div className="flex flex-col items-start">
           <h3 className="text-white">Tech</h3>
-          <h1 className="text-white font-bold text-4xl">That i use</h1>
+          <h1 className="text-4xl font-bold text-white">That i use</h1>
           <hr></hr>
-          <div className="bg-red-500 w-20 h-1 mt-2"></div>
+          <div className="mt-2 h-1 w-20 bg-red-500"></div>
         </div>
-        <div className="grid grid-cols-4 gap-6 mt-6 text-white">
-          <div className="bg-gray-800 p-6 rounded-lg text-start hover:scale-105 transform transition duration-300 z-100">
-            <img src={js} alt="JavaScript" className="w-12 h-12 mb-4"></img>
-            <h4 className="font-bold mb-2">JavaScripts</h4>
+        <div className="mt-6 grid grid-cols-2 gap-4 text-white sm:grid-cols-3 xl:grid-cols-4">
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
+            <img src={js} alt="JavaScript" className="mb-4 h-12 w-12"></img>
+            <h4 className="mb-2 font-bold">JavaScripts</h4>
             <p>Language that i learnt</p>
           </div>
-          <div className="bg-gray-800 p-6 rounded-lg text-start hover:scale-105 transform transition duration-300 z-100">
-            <img src={rt} alt="React" className="w-12 h-12 mb-4"></img>
-            <h4 className="font-bold mb-2">React.Js</h4>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
+            <img src={rt} alt="React" className="mb-4 h-12 w-12"></img>
+            <h4 className="mb-2 font-bold">React.Js</h4>
             <p>JavaScript library</p>
           </div>
-          <div className="bg-gray-800 p-6 rounded-lg text-start hover:scale-105 transform transition duration-300 z-100">
-            <img src={node} alt="JavaScript" className="w-12 h-12 mb-4"></img>
-            <h4 className="font-bold mb-2">Node.Js</h4>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
+            <img src={node} alt="JavaScript" className="mb-4 h-12 w-12"></img>
+            <h4 className="mb-2 font-bold">Node.Js</h4>
             <p>JavaScript Server runner</p>
           </div>
-          <div className="bg-gray-800 p-6 rounded-lg text-start hover:scale-105 transform transition duration-300 z-100">
-            <img src={ex} alt="React" className="w-12 h-12 mb-4"></img>
-            <h4 className="font-bold mb-2">Express.Js</h4>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
+            <img src={ex} alt="React" className="mb-4 h-12 w-12"></img>
+            <h4 className="mb-2 font-bold">Express.Js</h4>
             <p>Backend Framework from Node Js</p>
           </div>
-          <div className="bg-gray-800 p-6 rounded-lg text-start hover:scale-105 transform transition duration-300 z-100">
-            <img src={bs} alt="Bootstrap" className="w-12 h-12 mb-4"></img>
-            <h4 className="font-bold mb-2">Bootstrap</h4>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
+            <img src={bs} alt="Bootstrap" className="mb-4 h-12 w-12"></img>
+            <h4 className="mb-2 font-bold">Bootstrap</h4>
             <p>Easy to use</p>
           </div>
-          <div className="bg-gray-800 p-6 rounded-lg text-start hover:scale-105 transform transition duration-300 z-100">
-            <img src={tw} alt="Tailwind CSS" className="w-12 h-12 mb-4"></img>
-            <h4 className="font-bold mb-2">Tailwind CSS</h4>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
+            <img src={tw} alt="Tailwind CSS" className="mb-4 h-12 w-12"></img>
+            <h4 className="mb-2 font-bold">Tailwind CSS</h4>
             <p>More Flexibel than Bootstrap</p>
           </div>
-          <div className="bg-gray-800 p-6 rounded-lg text-start hover:scale-105 transform transition duration-300 z-100">
-            <img src={github} alt="GitHub" className="w-12 h-12 mb-4"></img>
-            <h4 className="font-bold mb-2">GitHub</h4>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
+            <img src={github} alt="GitHub" className="mb-4 h-12 w-12"></img>
+            <h4 className="mb-2 font-bold">GitHub</h4>
             <p>Make repositories and saving the code</p>
           </div>
-          <div className="bg-gray-800 p-6 rounded-lg text-start hover:scale-105 transform transition duration-300 z-100">
-            <img src={git} alt="GitHub" className="w-12 h-12 mb-4"></img>
-            <h4 className="font-bold mb-2">Git</h4>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
+            <img src={git} alt="GitHub" className="mb-4 h-12 w-12"></img>
+            <h4 className="mb-2 font-bold">Git</h4>
             <p>Version Control System (VCS)</p>
           </div>
         </div>
       </div>
       <div id="projects">
-        <div className="mt-48 px-40">
+        <div className="mt-24 px-4 sm:px-6 lg:mt-48 lg:px-10 xl:px-20">
           <div className="flex flex-col items-start">
             <h3 className="text-white">My</h3>
-            <h1 className="text-white font-bold text-4xl">Projects</h1>
+            <h1 className="text-4xl font-bold text-white">Projects</h1>
             <hr></hr>
-            <div className="bg-red-500 w-20 h-1 mt-2"></div>
+            <div className="mt-2 h-1 w-20 bg-red-500"></div>
           </div>
 
-          <div className="grid grid-cols-2 gap-6 mt-6 text-white">
-            <div className="bg-gray-800 rounded-lg overflow-hidden hover:scale-105 transform transition duration-300">
+          <div className="mt-6 grid grid-cols-1 gap-6 text-white md:grid-cols-2">
+            <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
               <div className="relative hover:cursor-pointer">
                 <a href="https://github.com/Mhmd7uLL/catatan-belanja">
-                  <img src={catatB} className="w-full h-auto" />
-                  <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-4">
-                    <h4 className="font-bold text-white mb-2">Catatan Belanja</h4>
-                    <div className="flex space-x-2">
-                      <img
-                        src={js}
-                        alt="JavaScript"
-                        className="w-10 h-10"
-                      ></img>
-                      <img src={rt} alt="React" className="w-10 h-10"></img>
-                      <img
-                        src={node}
-                        alt="NodeJS"
-                        className="w-10 h-10"
-                      ></img>
-                      <img
-                        src={ex}
-                        alt="NodeJS"
-                        className="w-10 h-10"
-                      ></img>
+                  <img src={catatB} className="h-auto w-full" />
+                  <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
+                    <h4 className="mb-2 font-bold text-white">Catatan Belanja</h4>
+                    <div className="flex flex-wrap gap-2">
+                      <img src={js} alt="JavaScript" className="h-10 w-10"></img>
+                      <img src={rt} alt="React" className="h-10 w-10"></img>
+                      <img src={node} alt="NodeJS" className="h-10 w-10"></img>
+                      <img src={ex} alt="NodeJS" className="h-10 w-10"></img>
                     </div>
-                    <p className="text-gray-200 text-sm">
+                    <p className="mt-2 text-sm text-gray-200">
                       Simple shopping list. It's basically just the frontend, but I added simple backend server.
                     </p>
                   </div>
                 </a>
               </div>
             </div>
-            <div className="bg-gray-800 rounded-lg overflow-hidden hover:scale-105 transform transition duration-300">
+            <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
               <div className="relative hover:cursor-pointer">
                 <a href="https://github.com/Mhmd7uLL/PortFolioReact">
-                  <img src={porto} className="w-full h-auto" />
-                  <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-4">
-                    <h4 className="font-bold text-white mb-2">Portfolio</h4>
-                    <div className="flex space-x-2">
-                      <img
-                        src={js}
-                        alt="JavaScript"
-                        className="w-10 h-10"
-                      ></img>
-                      <img src={rt} alt="React" className="w-10 h-10"></img>
-                      <img
-                        src={tw}
-                        alt="Tailwind CSS"
-                        className="w-10 h-10"
-                      ></img>
+                  <img src={porto} className="h-auto w-full" />
+                  <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
+                    <h4 className="mb-2 font-bold text-white">Portfolio</h4>
+                    <div className="flex flex-wrap gap-2">
+                      <img src={js} alt="JavaScript" className="h-10 w-10"></img>
+                      <img src={rt} alt="React" className="h-10 w-10"></img>
+                      <img src={tw} alt="Tailwind CSS" className="h-10 w-10"></img>
                     </div>
-                    <p className="text-gray-200 text-sm">
+                    <p className="mt-2 text-sm text-gray-200">
                       My Portfolio website
                     </p>
                   </div>
                 </a>
               </div>
             </div>
-            <div className="bg-gray-800 rounded-lg overflow-hidden hover:scale-105 transform transition duration-300">
+            <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
               <div className="relative hover:cursor-pointer">
                 <a href="https://github.com/Mhmd7uLL/siakadu">
-                  <img src={siakadu} className="w-full h-auto" />
-                  <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-4">
-                    <h4 className="font-bold text-white mb-2">
+                  <img src={siakadu} className="h-auto w-full" />
+                  <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
+                    <h4 className="mb-2 font-bold text-white">
                       Academic System (Siakadu)
                     </h4>
-                    <div className="flex space-x-2">
-                      <img
-                        src={js}
-                        alt="JavaScript"
-                        className="w-10 h-10"
-                      ></img>
-                      <img src={rt} alt="React" className="w-10 h-10"></img>
-                      <img src={bs} alt="Bootstrap" className="w-10 h-10"></img>
-                      <img
-                        src={node}
-                        alt="NodeJS"
-                        className="w-10 h-10"
-                      ></img>
-                      <img
-                        src={ex}
-                        alt="NodeJS"
-                        className="w-10 h-10"
-                      ></img>
-                      <img
-                        src={docker}
-                        alt="Docker"
-                        className="w-10 h-10"
-                      ></img>
-                      <img
-                        src={postgre}
-                        alt="PostgreSQL"
-                        className="w-10 h-10"
-                      ></img>
+                    <div className="flex flex-wrap gap-2">
+                      <img src={js} alt="JavaScript" className="h-10 w-10"></img>
+                      <img src={rt} alt="React" className="h-10 w-10"></img>
+                      <img src={bs} alt="Bootstrap" className="h-10 w-10"></img>
+                      <img src={node} alt="NodeJS" className="h-10 w-10"></img>
+                      <img src={ex} alt="NodeJS" className="h-10 w-10"></img>
+                      <img src={docker} alt="Docker" className="h-10 w-10"></img>
+                      <img src={postgre} alt="PostgreSQL" className="h-10 w-10"></img>
                     </div>
-                    <p className="text-gray-200 text-sm">
+                    <p className="mt-2 text-sm text-gray-200">
                       Academic Information System for University students.
                       Project that i made with my team. Also my role as
                       Frontend.
@@ -189,31 +149,19 @@ function Projects() {
                 </a>
               </div>
             </div>
-            <div className="bg-gray-800 rounded-lg overflow-hidden hover:scale-105 transform transition duration-300">
+            <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
               <div className="relative hover:cursor-pointer">
                 <a href="https://github.com/Mhmd7uLL/LumoraTech-store">
-                  <img src={Lumora} className="w-full h-auto" />
-                  <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-4">
-                    <h4 className="font-bold text-white mb-2">Lumora Tech</h4>
-                    <div className="flex space-x-2">
-                      <img src={html} alt="React" className="w-10 h-10"></img>
-                      <img
-                        src={css}
-                        alt="Bootstrap"
-                        className="w-10 h-10"
-                      ></img>
-                      <img
-                        src={js}
-                        alt="Tailwind CSS"
-                        className="w-10 h-10"
-                      ></img>
-                      <img
-                        src={php}
-                        alt="PostgreSQL"
-                        className="w-10 h-10"
-                      ></img>
+                  <img src={Lumora} className="h-auto w-full" />
+                  <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
+                    <h4 className="mb-2 font-bold text-white">Lumora Tech</h4>
+                    <div className="flex flex-wrap gap-2">
+                      <img src={html} alt="React" className="h-10 w-10"></img>
+                      <img src={css} alt="Bootstrap" className="h-10 w-10"></img>
+                      <img src={js} alt="Tailwind CSS" className="h-10 w-10"></img>
+                      <img src={php} alt="PostgreSQL" className="h-10 w-10"></img>
                     </div>
-                    <p className="text-gray-200 text-sm">
+                    <p className="mt-2 text-sm text-gray-200">
                       Online E-commerce that sells various tech products. Such
                       as laptop, computer, and accessories.
                     </p>
@@ -221,26 +169,18 @@ function Projects() {
                 </a>
               </div>
             </div>
-            <div className="bg-gray-800 rounded-lg overflow-hidden hover:scale-105 transform transition duration-300">
+            <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
               <div className="relative hover:cursor-pointer">
                 <a href="https://github.com/Mhmd7uLL/AverraStore-Prototype">
-                  <img src={Averra} className="w-full h-auto" />
-                  <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-4">
-                    <h4 className="font-bold text-white mb-2">Averra Store</h4>
-                    <div className="flex space-x-2">
-                      <img src={html} alt="React" className="w-10 h-10"></img>
-                      <img
-                        src={css}
-                        alt="Bootstrap"
-                        className="w-10 h-10"
-                      ></img>
-                      <img
-                        src={js}
-                        alt="Tailwind CSS"
-                        className="w-10 h-10"
-                      ></img>
+                  <img src={Averra} className="h-auto w-full" />
+                  <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
+                    <h4 className="mb-2 font-bold text-white">Averra Store</h4>
+                    <div className="flex flex-wrap gap-2">
+                      <img src={html} alt="React" className="h-10 w-10"></img>
+                      <img src={css} alt="Bootstrap" className="h-10 w-10"></img>
+                      <img src={js} alt="Tailwind CSS" className="h-10 w-10"></img>
                     </div>
-                    <p className="text-gray-200 text-sm">
+                    <p className="mt-2 text-sm text-gray-200">
                       Online E-commerce that sells various in-game items from
                       any games.
                     </p>
@@ -248,26 +188,18 @@ function Projects() {
                 </a>
               </div>
             </div>
-            <div className="bg-gray-800 rounded-lg overflow-hidden hover:scale-105 transform transition duration-300">
+            <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
               <div className="relative hover:cursor-pointer">
                 <a href="https://github.com/Mhmd7uLL/TehTea-SimpleTeaStore">
-                  <img src={TehTea} className="w-full h-auto" />
-                  <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-4">
-                    <h4 className="font-bold text-white mb-2">TehTea</h4>
-                    <div className="flex space-x-2">
-                      <img src={html} alt="React" className="w-10 h-10"></img>
-                      <img
-                        src={css}
-                        alt="Bootstrap"
-                        className="w-10 h-10"
-                      ></img>
-                      <img
-                        src={js}
-                        alt="Tailwind CSS"
-                        className="w-10 h-10"
-                      ></img>
+                  <img src={TehTea} className="h-auto w-full" />
+                  <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
+                    <h4 className="mb-2 font-bold text-white">TehTea</h4>
+                    <div className="flex flex-wrap gap-2">
+                      <img src={html} alt="React" className="h-10 w-10"></img>
+                      <img src={css} alt="Bootstrap" className="h-10 w-10"></img>
+                      <img src={js} alt="Tailwind CSS" className="h-10 w-10"></img>
                     </div>
-                    <p className="text-gray-200 text-sm">
+                    <p className="mt-2 text-sm text-gray-200">
                       Online Tea Shop that sells various tea and some drinks
                       products.
                     </p>
@@ -277,36 +209,36 @@ function Projects() {
             </div>
           </div>
         </div>
-        <div className="grid grid-cols-2 gap-6 mt-6 text-white px-37">
-          <div className="bg-gray-800 rounded-lg overflow-hidden hover:scale-105 transform transition duration-300">
+        <div className="mt-6 grid grid-cols-1 gap-6 px-4 text-white sm:px-6 md:grid-cols-2 lg:px-10 xl:px-20">
+          <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
             <div className="relative hover:cursor-pointer">
               <a href="https://calculator-three-kappa-81.vercel.app/">
-                <img src={calc} className="w-full h-auto" />
-                <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-4">
-                  <h4 className="font-bold text-white mb-2">Calculator</h4>
-                  <div className="flex space-x-2">
-                    <img src={html} alt="html" className="w-10 h-10"></img>
-                    <img src={css} alt="cs" className="w-10 h-10"></img>
+                <img src={calc} className="h-auto w-full" />
+                <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
+                  <h4 className="mb-2 font-bold text-white">Calculator</h4>
+                  <div className="flex flex-wrap gap-2">
+                    <img src={html} alt="html" className="h-10 w-10"></img>
+                    <img src={css} alt="cs" className="h-10 w-10"></img>
                   </div>
-                  <p className="text-gray-200 text-sm">
+                  <p className="mt-2 text-sm text-gray-200">
                     Simple calculator project
                   </p>
                 </div>
               </a>
             </div>
           </div>
-          <div className="bg-gray-800 rounded-lg overflow-hidden hover:scale-105 transform transition duration-300">
+          <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
             <div className="relative hover:cursor-pointer">
               <a href="https://mhmd7ull.github.io/TicTacToe/">
-                <img src={tictac} className="w-full h-auto" />
-                <div className="absolute inset-0 bg-black/60 flex flex-col justify-end p-4">
-                  <h4 className="font-bold text-white mb-2">Tic Tac Toe</h4>
-                  <div className="flex space-x-2">
-                    <img src={html} alt="html" className="w-10 h-10"></img>
-                    <img src={css} alt="css" className="w-10 h-10"></img>
-                    <img src={js} alt="javascript" className="w-10 h-10"></img>
+                <img src={tictac} className="h-auto w-full" />
+                <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
+                  <h4 className="mb-2 font-bold text-white">Tic Tac Toe</h4>
+                  <div className="flex flex-wrap gap-2">
+                    <img src={html} alt="html" className="h-10 w-10"></img>
+                    <img src={css} alt="css" className="h-10 w-10"></img>
+                    <img src={js} alt="javascript" className="h-10 w-10"></img>
                   </div>
-                  <p className="text-gray-200 text-sm">
+                  <p className="mt-2 text-sm text-gray-200">
                     Simple JS Tic Tac Toe game
                   </p>
                 </div>

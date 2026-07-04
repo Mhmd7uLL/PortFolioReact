@@ -5,23 +5,23 @@ function About() {
 
   return (
     <div>
-      <div className="px-40 mt-30">
+      <div className="mt-16 px-4 sm:px-6 lg:mt-30 lg:px-10 xl:px-20">
         <div className="flex flex-col items-start">
           <h3 className="text-white">Summary of</h3>
-          <h1 className="text-white font-bold text-4xl">Myself</h1>
+          <h1 className="text-4xl font-bold text-white">Myself</h1>
           <hr></hr>
-          <div className="bg-red-500 w-20 h-1 mt-2"></div>
+          <div className="mt-2 h-1 w-20 bg-red-500"></div>
         </div>
-        <div className="mt-10 mb-30">
-          <p className="text-gray-100 text-lg text-justify">
+        <div className="mb-30 mt-10">
+          <p className="text-justify text-lg text-gray-100 sm:text-xl">
             Hello! I'm Julian, an undergraduate student of Surabaya State
-            University, majoring in Informatics Engineering or known as Computer Science. 
-            Interested in Web Development and passionate about creating engaging, scalable 
+            University, majoring in Informatics Engineering or known as Computer Science.
+            Interested in Web Development and passionate about creating engaging, scalable
             and user-friendly web applications.<br></br>
             <br></br>
             Throughout my academic journey, I've gained a solid foundation in
-            programming languages such as C++ and JavaScript. I enjoy collaborating 
-            on projects that challenge my problem-solving skills and allow me to contribute 
+            programming languages such as C++ and JavaScript. I enjoy collaborating
+            on projects that challenge my problem-solving skills and allow me to contribute
             to innovative solutions.<br></br>
             <br></br>
             My goal is to continuously improve my skills on my specialization, which is Web
@@ -31,18 +31,18 @@ function About() {
           </p>
         </div>
       </div>
-      <div className="px-40">
+      <div className="px-4 sm:px-6 lg:px-10 xl:px-20">
         <div className="flex flex-col items-start">
           <h3 className="text-white">My</h3>
-          <h1 className="text-white font-bold text-4xl">Journey</h1>
+          <h1 className="text-4xl font-bold text-white">Journey</h1>
           <hr></hr>
-          <div className="bg-red-500 w-20 h-1 mt-2"></div>
+          <div className="mt-2 h-1 w-20 bg-red-500"></div>
         </div>
 
-        <div className="pt-10 flex justify-center">
-          <div className="relative grid grid-cols-3 p-1 border-2 border-red-500 rounded-full w-[25rem]">
+        <div className="flex justify-center pt-10">
+          <div className="relative grid w-full max-w-[25rem] grid-cols-3 rounded-full border-2 border-red-500 p-1">
             <div
-              className={`absolute top-1 bottom-1 w-1/3 rounded-full bg-red-500 transition-transform duration-300 ${
+              className={`absolute bottom-1 top-1 w-1/3 rounded-full bg-red-500 transition-transform duration-300 ${
                 active === "education"
                   ? "translate-x-0"
                   : active === "experience"
@@ -53,7 +53,7 @@ function About() {
 
             <button
               onClick={() => setActive("education")}
-              className={`relative z-10 h-10 rounded-full ${
+              className={`relative z-10 h-10 rounded-full text-sm sm:text-base ${
                 active === "education"
                   ? "text-white"
                   : "text-red-500 hover:bg-red-200"
@@ -64,7 +64,7 @@ function About() {
 
             <button
               onClick={() => setActive("experience")}
-              className={`relative z-10 h-10 rounded-full ${
+              className={`relative z-10 h-10 rounded-full text-sm sm:text-base ${
                 active === "experience"
                   ? "text-white"
                   : "text-red-500 hover:bg-red-200"
@@ -75,7 +75,7 @@ function About() {
 
             <button
               onClick={() => setActive("achievements")}
-              className={`relative z-10 h-10 rounded-full px-4 ${
+              className={`relative z-10 h-10 rounded-full px-4 text-sm sm:text-base ${
                 active === "achievements"
                   ? "text-white"
                   : "text-red-500 hover:bg-red-200"
@@ -86,17 +86,17 @@ function About() {
           </div>
         </div>
 
-        <div className="mt-10 bg-gray-800 pt-2 pb-16 px-15 rounded-lg">
+        <div className="mt-10 rounded-lg bg-gray-800 px-4 pb-16 pt-2 sm:px-6 lg:px-8">
           {active === "education" && (
-            <div className="animate-fade-slide mt-15 flex flex-row items-start space-x-10">
+            <div className="animate-fade-slide mt-15 flex flex-col items-start space-y-6 sm:flex-row sm:space-x-10 sm:space-y-0">
               <div>
-                <div className="bg-red-500 w-5 h-5 rounded-full mb-1 animate-pulse"></div>
-                <div className="h-37 border-l-3 border-white ml-2"></div>
-                <div className="bg-gray-900 w-5 h-5 border-2 border-red-700 rounded-full mt-1"></div>
+                <div className="mb-1 h-5 w-5 animate-pulse rounded-full bg-red-500"></div>
+                <div className="ml-2 h-37 border-l-3 border-white"></div>
+                <div className="mt-1 h-5 w-5 rounded-full border-2 border-red-700 bg-gray-900"></div>
               </div>
               <div>
                 <div className="text-white">
-                  <h4 className="font-semibold text-2xl">
+                  <h4 className="text-2xl font-semibold">
                     Surabaya State University
                   </h4>
                   <p>
@@ -106,14 +106,14 @@ function About() {
                       (2024 - Present)
                     </span>
                   </p>
-                  <p className="text-gray-400 mt-2">
+                  <p className="mt-2 text-gray-400">
                     focuses on the development and maintenance of software
                     applications that include various logic algorithms, data
                     structures and security.
                   </p>
                 </div>
                 <div className="mt-15 text-white">
-                  <h4 className="font-semibold mt-9 text-2xl">
+                  <h4 className="mt-9 text-2xl font-semibold">
                     SMAN 1 Lamongan
                   </h4>
                   <p>
@@ -129,19 +129,19 @@ function About() {
           )}
 
           {active === "experience" && (
-            <div className="animate-fade-slide mt-15 flex flex-row items-start space-x-10">
+            <div className="animate-fade-slide mt-15 flex flex-col items-start space-y-6 sm:flex-row sm:space-x-10 sm:space-y-0">
               <div>
-                <div className="bg-red-500 w-5 h-5 rounded-full mb-1 animate-pulse"></div>
-                <div className="h-20 border-l-3 border-white ml-2"></div>
+                <div className="mb-1 h-5 w-5 animate-pulse rounded-full bg-red-500"></div>
+                <div className="ml-2 h-20 border-l-3 border-white"></div>
               </div>
               <div>
                 <div className="text-white">
-                  <h4 className="font-semibold text-2xl">Volunteer</h4>
+                  <h4 className="text-2xl font-semibold">Volunteer</h4>
                   <p className="mb-2">
                     Logistics Specialist - Mbak Mas Fakultas Teknik
                     <span className="font-bold text-red-500"> (Nov 2025)</span>
                   </p>
-                  <p className="text-gray-400 my-2">
+                  <p className="my-2 text-gray-400">
                     Responsible for all equipment used for the event. Starting
                     from picking up the equipment, through the event's
                     implementation, until the event is finished.
@@ -150,7 +150,7 @@ function About() {
                     href="https://drive.google.com/file/d/10dB3JMp55SJ_L6R3-WLpPslvAurcunv2/view?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="relative z-10 bg-red-500 py-1 px-2 text-red-100 rounded-sm hover:bg-red-900 text-xl cursor-pointer"
+                    className="relative z-10 cursor-pointer rounded-sm bg-red-500 px-2 py-1 text-xl text-red-100 hover:bg-red-900"
                   >
                     Certificate ↗
                   </a>
@@ -160,45 +160,45 @@ function About() {
           )}
 
           {active === "achievements" && (
-            <div className="animate-fade-slide mt-15 flex flex-row items-start space-x-10">
+            <div className="animate-fade-slide mt-15 flex flex-col items-start space-y-6 sm:flex-row sm:space-x-10 sm:space-y-0">
               <div>
-                <div className="bg-red-500 w-5 h-5 rounded-full mb-1 animate-pulse"></div>
-                <div className="h-46 border-l-3 border-white ml-2"></div>
-                <div className="bg-gray-900 w-5 h-5 border-2 border-red-700 rounded-full mt-1"></div>
+                <div className="mb-1 h-5 w-5 animate-pulse rounded-full bg-red-500"></div>
+                <div className="ml-2 h-46 border-l-3 border-white"></div>
+                <div className="mt-1 h-5 w-5 rounded-full border-2 border-red-700 bg-gray-900"></div>
               </div>
               <div>
                 <div className="text-white">
-                  <h4 className="font-semibold text-2xl">
+                  <h4 className="text-2xl font-semibold">
                     INSYFEST - UI UX DESIGN
                   </h4>
                   <p className="text-red-500">Team Competition</p>
                   <p className="mb-2">
                     3rd Place
-                    <span className="text-red-500 font-bold"> (Nov 2025)</span>
+                    <span className="font-bold text-red-500"> (Nov 2025)</span>
                   </p>
                   <a
                     href="https://drive.google.com/file/d/1j3BpABp2EKx2KNrIE8SoS0EOW49FqHC2/view?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="relative z-10 bg-red-500 py-1 px-2 text-red-100 rounded-sm hover:bg-red-900 text-xl cursor-pointer"
+                    className="relative z-10 cursor-pointer rounded-sm bg-red-500 px-2 py-1 text-xl text-red-100 hover:bg-red-900"
                   >
                     Certificate ↗
                   </a>
                 </div>
-                <div className="text-white mt-23">
-                  <h4 className="font-semibold text-2xl">
+                <div className="mt-23 text-white">
+                  <h4 className="text-2xl font-semibold">
                     SLP UNESA - Web Development
                   </h4>
                   <p className="text-red-500">Individual Competition</p>
                   <p className="mb-2">
                     3rd Place
-                    <span className="text-red-500 font-bold"> (July 2025)</span>
+                    <span className="font-bold text-red-500"> (July 2025)</span>
                   </p>
                   <a
                     href="https://drive.google.com/file/d/100VMD2_yDQBjizEcsbzLmrxBACONuWyu/view?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="relative z-10 bg-red-500 py-1 px-2 text-red-100 rounded-sm hover:bg-red-900 text-xl cursor-pointer"
+                    className="relative z-10 cursor-pointer rounded-sm bg-red-500 px-2 py-1 text-xl text-red-100 hover:bg-red-900"
                   >
                     Certificate ↗
                   </a>
