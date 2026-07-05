@@ -45,8 +45,7 @@ function Navbar() {
             </svg>
           )}
         </button>
-
-        {/* Mobile/Tablet dropdown menu */}
+        
         {open && (
           <div className="absolute left-4 right-4 top-full mt-3 rounded-lg bg-gray-900/95 p-4 shadow-lg md:hidden">
             <ul className="flex flex-col items-center gap-3 text-sm font-semibold text-white">

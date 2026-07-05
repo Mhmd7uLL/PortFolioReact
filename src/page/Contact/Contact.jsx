@@ -5,8 +5,8 @@ function Contact() {
   return (
     <div className="relative z-10 mt-16 px-4 sm:px-6 lg:mt-30 lg:px-10 xl:px-20">
       <div className="flex flex-col items-start">
-        <h3 className="text-white">Get in</h3>
-        <h1 className="text-4xl font-bold text-white">Touch</h1>
+        <h3 className="text-sm sm:text-lg text-white">Get in</h3>
+        <h1 className="text-3xl sm:text-4xl font-bold text-white">Touch</h1>
         <hr></hr>
         <div className="mt-2 h-1 w-20 bg-red-500"></div>
       </div>
@@ -24,14 +24,14 @@ function Contact() {
         </p>
         <div>
           <a
-            className="flex flex-row items-center"
+            className="flex flex-row items-center w-10"
             href="https://github.com/mhmd7ull"
           >
             <img src={github} className="mr-4 mt-4 h-10 w-10" />
             <p className="mt-5 text-red-100">GitHub</p>
           </a>
           <a
-            className="flex flex-row items-center"
+            className="flex flex-row items-center w-10"
             href="https://www.linkedin.com/in/Mhmd7ull/"
           >
             <img src={linkedin} className="mr-4 mt-4 h-10 w-10" />

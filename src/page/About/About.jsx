@@ -7,13 +7,13 @@ function About() {
     <div>
       <div className="mt-16 px-4 sm:px-6 lg:mt-30 lg:px-10 xl:px-20">
         <div className="flex flex-col items-start">
-          <h3 className="text-white">Summary of</h3>
-          <h1 className="text-4xl font-bold text-white">Myself</h1>
+          <h3 className="text-sm text-white">Summary of</h3>
+          <h1 className="text-3xl sm:text-4xl font-bold text-white">Myself</h1>
           <hr></hr>
           <div className="mt-2 h-1 w-20 bg-red-500"></div>
         </div>
         <div className="mb-30 mt-10">
-          <p className="text-justify text-lg text-gray-100 sm:text-xl">
+          <p className="text-justify text-xs text-gray-100 md:text-sm lg:text-base">
             Hello! I'm Julian, an undergraduate student of Surabaya State
             University, majoring in Informatics Engineering or known as Computer Science.
             Interested in Web Development and passionate about creating engaging, scalable
@@ -33,8 +33,8 @@ function About() {
       </div>
       <div className="px-4 sm:px-6 lg:px-10 xl:px-20">
         <div className="flex flex-col items-start">
-          <h3 className="text-white">My</h3>
-          <h1 className="text-4xl font-bold text-white">Journey</h1>
+          <h3 className="text-sm text-white">My</h3>
+          <h1 className="text-3xl sm:text-4xl font-bold text-white">Journey</h1>
           <hr></hr>
           <div className="mt-2 h-1 w-20 bg-red-500"></div>
         </div>
@@ -88,10 +88,10 @@ function About() {
 
         <div className="mt-10 rounded-lg bg-gray-800 px-4 pb-16 pt-2 sm:px-6 lg:px-8">
           {active === "education" && (
-            <div className="animate-fade-slide mt-15 flex flex-col items-start space-y-6 sm:flex-row sm:space-x-10 sm:space-y-0">
-              <div>
-                <div className="mb-1 h-5 w-5 animate-pulse rounded-full bg-red-500"></div>
-                <div className="ml-2 h-37 border-l-3 border-white"></div>
+            <div className="animate-fade-slide mt-15 flex flex-row items-start space-y-6 sm:space-x-10 sm:space-y-0">
+              <div className="mr-5 flex flex-col">
+                <div className="mt-2 mb-1 h-5 w-5 animate-pulse rounded-full bg-red-500"></div>
+                <div className="ml-2 h-48 sm:h-35 border-l-3 border-white"></div>
                 <div className="mt-1 h-5 w-5 rounded-full border-2 border-red-700 bg-gray-900"></div>
               </div>
               <div>
@@ -129,8 +129,8 @@ function About() {
           )}
 
           {active === "experience" && (
-            <div className="animate-fade-slide mt-15 flex flex-col items-start space-y-6 sm:flex-row sm:space-x-10 sm:space-y-0">
-              <div>
+            <div className="animate-fade-slide mt-15 flex flex-row items-start space-y-6 sm:space-x-10 sm:space-y-0">
+              <div className="mr-5 flex flex-col">
                 <div className="mb-1 h-5 w-5 animate-pulse rounded-full bg-red-500"></div>
                 <div className="ml-2 h-20 border-l-3 border-white"></div>
               </div>
@@ -160,8 +160,8 @@ function About() {
           )}
 
           {active === "achievements" && (
-            <div className="animate-fade-slide mt-15 flex flex-col items-start space-y-6 sm:flex-row sm:space-x-10 sm:space-y-0">
-              <div>
+            <div className="animate-fade-slide mt-15 flex flex-row items-start space-y-6 sm:space-x-10 sm:space-y-0">
+              <div className="mr-5 flex flex-col">
                 <div className="mb-1 h-5 w-5 animate-pulse rounded-full bg-red-500"></div>
                 <div className="ml-2 h-46 border-l-3 border-white"></div>
                 <div className="mt-1 h-5 w-5 rounded-full border-2 border-red-700 bg-gray-900"></div>

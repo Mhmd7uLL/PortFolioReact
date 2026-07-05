@@ -17,20 +17,20 @@ function Home() {
   return (
     <div>
       <header
-        className="relative z-10 mt-10 flex flex-col-reverse items-center justify-center gap-8 px-4 py-12 text-white sm:px-6 sm:py-16 lg:mt-24 lg:flex-row lg:justify-evenly lg:gap-12 lg:px-10 lg:py-20 xl:px-20"
+        className="relative z-10 mt-10 flex flex-col-reverse items-center justify-center gap-8 px-4 py-1 text-white sm:px-6 sm:py-16 lg:mt-24 lg:flex-row lg:justify-between lg:gap-12 lg:px-10 lg:pb-20 lg:pt-1 xl:px-20"
         id="home"
       >
         <div className="max-w-2xl text-center lg:text-left">
-          <h1 className="z-10 mb-4 text-5xl font-light leading-tight sm:text-6xl lg:text-8xl">
+          <h1 className="z-10 mb-4 text-4xl font-light leading-tight sm:text-6xl lg:text-8xl">
             Hello!, I'm<br></br>
             <span className="font-medium">Julian</span>
           </h1>
-          <p className="mx-auto max-w-xl text-justify text-gray-300 sm:text-lg lg:mx-0">
+          <p className="mx-auto text-sm max-w-xl text-justify text-gray-300 sm:text-lg lg:mx-0">
             Full time student from Surabaya State University, majoring in Informatics
             Engineering. Passionate in Software Development.
           </p>
           <a
-            className="mt-4 inline-block text-gray-400 hover:underline"
+            className="mt-4 text-sm inline-block text-gray-400 hover:underline lg:text-base"
             href="https://drive.google.com/file/d/14KpT7TqYUbBTEiovWpuBw2Cnj0TkpV2O/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
@@ -38,10 +38,10 @@ function Home() {
             <h3>See my CV here ↗</h3>
           </a>
           <div className="relative z-10 mt-5 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
-            <button className="rounded-md border-2 border-red-500 px-4 py-2 text-white transition duration-300 hover:cursor-pointer hover:bg-red-500">
+            <button className="text-sm rounded-md border-2 border-red-500 px-4 py-2 text-white transition duration-300 hover:cursor-pointer hover:bg-red-500 lg:text-base">
               <Link to="/about">Get to know more about me</Link>
             </button>
-            <button className="rounded-md border-2 border-red-500 px-4 py-2 text-white transition duration-300 hover:cursor-pointer hover:bg-red-500">
+            <button className="text-sm rounded-md border-2 border-red-500 px-4 py-2 text-white transition duration-300 hover:cursor-pointer hover:bg-red-500 lg:text-base">
               <Link to="/contact">Contact me</Link>
             </button>
           </div>
@@ -57,14 +57,14 @@ function Home() {
         </div>
       </header>
 
-      <div className="mb-20 px-4 sm:px-6 lg:px-10 xl:px-20">
+      <div className="mb-20 px-4 pt-20 lg:pt-0 sm:px-6 lg:px-10 xl:px-20">
         <div className="flex flex-col items-start">
-          <h3 className="text-white">Latest</h3>
-          <h1 className="text-4xl font-bold text-white">Projects</h1>
+          <h3 className="text-sm sm:text-lg text-white">Latest</h3>
+          <h1 className="text-3xl sm:text-4xl font-bold text-white">Projects</h1>
           <hr></hr>
           <div className="relative z-10 mb-3 mt-2 flex w-full flex-row items-center justify-between text-white">
             <div className="mt-2 h-1 w-20 bg-red-500"></div>
-            <p className="hover:cursor-pointer hover:text-red-500">
+            <p className="text-sm hover:cursor-pointer hover:text-red-500 lg:text-base">
               <Link to="/projects">Show All</Link>
             </p>
           </div>
@@ -80,15 +80,15 @@ function Home() {
                     Sistem Akademik (SIAKAD)
                   </h4>
                   <div className="flex flex-wrap gap-2">
-                    <img src={js} alt="JavaScript" className="h-10 w-10"></img>
-                    <img src={rt} alt="React" className="h-10 w-10"></img>
-                    <img src={bs} alt="Bootstrap" className="h-10 w-10"></img>
-                    <img src={node} alt="Node" className="h-10 w-10"></img>
-                    <img src={ex} alt="Express" className="h-10 w-10"></img>
-                    <img src={docker} alt="Docker" className="h-10 w-10"></img>
-                    <img src={postgre} alt="PostgreSQL" className="h-10 w-10"></img>
+                    <img src={js} alt="JavaScript" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                    <img src={rt} alt="React" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                    <img src={bs} alt="Bootstrap" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                    <img src={node} alt="Node" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                    <img src={ex} alt="Express" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                    <img src={docker} alt="Docker" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                    <img src={postgre} alt="PostgreSQL" className="h-7 w-7 sm:h-10 sm:w-10"></img>
                   </div>
-                  <p className="mt-2 text-sm text-gray-200">
+                  <p className="mt-2 text-xs sm:text-sm text-gray-200">
                     Academic Information System. Final Term Project
                     that i made with my team. Also my role as Frontend.
                   </p>
@@ -103,13 +103,13 @@ function Home() {
                 <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
                   <h4 className="mb-2 font-bold text-white">Catatan Belanja</h4>
                   <div className="flex flex-wrap gap-2">
-                    <img src={js} alt="JavaScript" className="h-10 w-10"></img>
-                    <img src={rt} alt="React" className="h-10 w-10"></img>
-                    <img src={node} alt="NodeJS" className="h-10 w-10"></img>
-                    <img src={ex} alt="NodeJS" className="h-10 w-10"></img>
+                    <img src={js} alt="JavaScript" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                    <img src={rt} alt="React" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                    <img src={node} alt="NodeJS" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                    <img src={ex} alt="NodeJS" className="h-7 w-7 sm:h-10 sm:w-10"></img>
                   </div>
-                  <p className="mt-2 text-sm text-gray-200">
-                    Simple shopping list. It's basically just the frontend, but I added simple backend server.
+                  <p className="mt-2 text-xs sm:text-sm text-gray-200">
+                    Simple shopping list.
                   </p>
                 </div>
               </a>
