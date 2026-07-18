@@ -7,6 +7,7 @@ import rt from "../../assets/project-src/react.svg";
 import js from "../../assets/project-src/js.svg";
 import bs from "../../assets/project-src/bs.svg";
 import ex from "../../assets/project-src/express.png";
+import mysql from "../../assets/project-src/mysql.svg";
 
 // Importing project pics
 import siakadu from "../../assets/siakadu.jpeg";
@@ -107,6 +108,7 @@ function Home() {
                     <img src={rt} alt="React" className="h-7 w-7 sm:h-10 sm:w-10"></img>
                     <img src={node} alt="NodeJS" className="h-7 w-7 sm:h-10 sm:w-10"></img>
                     <img src={ex} alt="NodeJS" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                    <img src={mysql} alt="NodeJS" className="h-7 w-7 sm:h-10 sm:w-10"></img>
                   </div>
                   <p className="mt-2 text-xs sm:text-sm text-gray-200">
                     Simple shopping list.

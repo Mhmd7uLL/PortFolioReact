@@ -12,6 +12,7 @@ import tw from "../../assets/project-src/tailwind.svg";
 import github from "../../assets/contact/github.svg";
 import ex from "../../assets/project-src/express.png";
 import git from "../../assets/project-src/git.png";
+import mysql from "../../assets/project-src/mysql.svg";
 
 // Importing project pics
 import siakadu from "../../assets/siakadu.jpeg";
@@ -33,46 +34,42 @@ function Projects() {
           <hr></hr>
           <div className="mt-2 h-1 w-20 bg-red-500"></div>
         </div>
-        <div className="mt-6 grid grid-cols-2 gap-4 text-white sm:grid-cols-3 xl:grid-cols-4">
-          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
-            <img src={js} alt="JavaScript" className="mb-4 h-12 w-12"></img>
+        <div className="mt-6 grid grid-cols-3 gap-4 text-white sm:grid-cols-3 md:grid-cols-5 xl:grid-cols-6">
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
+            <img src={js} alt="JavaScript" className="my-2 h-12 w-12"></img>
             <h4 className="mb-2 font-bold">JavaScripts</h4>
-            <p className="text-xs lg:text-base">Language that i learnt</p>
           </div>
-          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
-            <img src={rt} alt="React" className="mb-4 h-12 w-12"></img>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
+            <img src={rt} alt="React" className="my-2 h-12 w-12"></img>
             <h4 className="mb-2 font-bold">React.Js</h4>
-            <p className="text-xs lg:text-base">JavaScript library</p>
           </div>
-          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
-            <img src={node} alt="JavaScript" className="mb-4 h-12 w-12"></img>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
+            <img src={node} alt="JavaScript" className="my-2 h-12 w-12"></img>
             <h4 className="mb-2 font-bold">Node.Js</h4>
-            <p className="text-xs lg:text-base">JavaScript Server runner</p>
           </div>
-          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
-            <img src={ex} alt="React" className="mb-4 h-12 w-12"></img>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
+            <img src={ex} alt="React" className="my-2 h-12 w-12"></img>
             <h4 className="mb-2 font-bold">Express.Js</h4>
-            <p className="text-xs lg:text-base">Backend Framework from Node Js</p>
           </div>
-          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
-            <img src={bs} alt="Bootstrap" className="mb-4 h-12 w-12"></img>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
+            <img src={bs} alt="Bootstrap" className="my-2 h-12 w-12"></img>
             <h4 className="mb-2 font-bold">Bootstrap</h4>
-            <p className="text-xs lg:text-base">Easy to use</p>
           </div>
-          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
-            <img src={tw} alt="Tailwind CSS" className="mb-4 h-12 w-12"></img>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
+            <img src={tw} alt="Tailwind CSS" className="my-2 h-12 w-12"></img>
             <h4 className="mb-2 font-bold">Tailwind CSS</h4>
-            <p className="text-xs lg:text-base">More Flexibel than Bootstrap</p>
           </div>
-          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
-            <img src={github} alt="GitHub" className="mb-4 h-12 w-12"></img>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
+            <img src={mysql} alt="GitHub" className="my-2 h-12 w-12"></img>
+            <h4 className="mb-2 font-bold">MySQL</h4>
+          </div>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
+            <img src={github} alt="GitHub" className="my-2 h-12 w-12"></img>
             <h4 className="mb-2 font-bold">GitHub</h4>
-            <p className="text-xs lg:text-base">Making repositories and saving the code</p>
           </div>
-          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6">
-            <img src={git} alt="GitHub" className="mb-4 h-12 w-12"></img>
+          <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
+            <img src={git} alt="GitHub" className="my-2 h-12 w-12"></img>
             <h4 className="mb-2 font-bold">Git</h4>
-            <p className="text-xs lg:text-base">Version Control System (VCS)</p>
           </div>
         </div>
       </div>
@@ -97,9 +94,10 @@ function Projects() {
                       <img src={rt} alt="React" className="h-7 w-7 sm:h-10 sm:w-10"></img>
                       <img src={node} alt="NodeJS" className="h-7 w-7 sm:h-10 sm:w-10"></img>
                       <img src={ex} alt="NodeJS" className="h-7 w-7 sm:h-10 sm:w-10"></img>
+                      <img src={mysql} alt="NodeJS" className="h-7 w-7 sm:h-10 sm:w-10"></img>
                     </div>
                     <p className="mt-2 text-xs sm:text-sm text-gray-200">
-                      Simple shopping list. It's basically just the frontend, but I added simple backend server.
+                      Simple shopping list.
                     </p>
                   </div>
                 </a>
