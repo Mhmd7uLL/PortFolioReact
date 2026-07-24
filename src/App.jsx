@@ -8,12 +8,14 @@ import About from "./page/About/About.jsx";
 import Projects from "./page/Projects/Projects.jsx";
 import Contact from "./page/Contact/Contact.jsx";
 import Footer from "./components/Footer/Footer.jsx";
+import NavBot from "./components/NavbarBot/NavbarBot.jsx";
 
 function App() {
   return (
     <div className="App bg-gray-900 min-h-screen relative overflow-hidden">
       <Particle />
       <Navbar />
+      <NavBot />
 
       <Routes>
         <Route path="/" element={<Home />} />

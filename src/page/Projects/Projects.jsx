@@ -37,39 +37,39 @@ function Projects() {
         <div className="mt-6 grid grid-cols-3 gap-4 text-white sm:grid-cols-3 md:grid-cols-5 xl:grid-cols-6">
           <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
             <img src={js} alt="JavaScript" className="my-2 h-12 w-12"></img>
-            <h4 className="mb-2 font-bold">JavaScripts</h4>
+            <h4 className="mb-2 font-bold text-xs sm:text-sm">JavaScript</h4>
           </div>
           <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
             <img src={rt} alt="React" className="my-2 h-12 w-12"></img>
-            <h4 className="mb-2 font-bold">React.Js</h4>
+            <h4 className="mb-2 font-bold text-xs sm:text-sm">React.Js</h4>
           </div>
           <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
             <img src={node} alt="JavaScript" className="my-2 h-12 w-12"></img>
-            <h4 className="mb-2 font-bold">Node.Js</h4>
+            <h4 className="mb-2 font-bold text-xs sm:text-sm">Node.Js</h4>
           </div>
           <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
             <img src={ex} alt="React" className="my-2 h-12 w-12"></img>
-            <h4 className="mb-2 font-bold">Express.Js</h4>
+            <h4 className="mb-2 font-bold text-xs sm:text-sm">Express.Js</h4>
           </div>
           <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
             <img src={bs} alt="Bootstrap" className="my-2 h-12 w-12"></img>
-            <h4 className="mb-2 font-bold">Bootstrap</h4>
+            <h4 className="mb-2 font-bold text-xs sm:text-sm">Bootstrap</h4>
           </div>
           <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
             <img src={tw} alt="Tailwind CSS" className="my-2 h-12 w-12"></img>
-            <h4 className="mb-2 font-bold">Tailwind CSS</h4>
+            <h4 className="mb-2 font-bold text-xs sm:text-sm text-center">Tailwind CSS</h4>
           </div>
           <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
             <img src={mysql} alt="GitHub" className="my-2 h-12 w-12"></img>
-            <h4 className="mb-2 font-bold">MySQL</h4>
+            <h4 className="mb-2 font-bold text-xs sm:text-sm">MySQL</h4>
           </div>
           <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
             <img src={github} alt="GitHub" className="my-2 h-12 w-12"></img>
-            <h4 className="mb-2 font-bold">GitHub</h4>
+            <h4 className="mb-2 font-bold text-xs sm:text-sm">GitHub</h4>
           </div>
           <div className="z-100 rounded-lg bg-gray-800 p-4 text-start transition duration-300 hover:scale-105 sm:p-6 place-items-center">
             <img src={git} alt="GitHub" className="my-2 h-12 w-12"></img>
-            <h4 className="mb-2 font-bold">Git</h4>
+            <h4 className="mb-2 font-bold text-xs sm:text-sm">Git</h4>
           </div>
         </div>
       </div>

@@ -12,14 +12,14 @@ function Contact() {
       </div>
 
       <div className="mb-40 mt-10">
-        <p className="text-lg text-gray-100">
+        <p className="text-xs lg:text-lg text-gray-100">
           Feel free to reach me out at : <br></br>
         </p>
         <p className="mt-6 text-lg font-semibold text-red-500">
           muhammadjulian254@gmail.com
         </p>
         <br></br>
-        <p className="text-lg text-gray-100">
+        <p className="text-xs lg:text-lg text-gray-100">
           You can also connect with me on some of platforms here:
         </p>
         <div>
@@ -28,14 +28,14 @@ function Contact() {
             href="https://github.com/mhmd7ull"
           >
             <img src={github} className="mr-4 mt-4 h-10 w-10" />
-            <p className="mt-5 text-red-100">GitHub</p>
+            <p className="mt-5 text-xs lg:text-lg text-red-100">GitHub</p>
           </a>
           <a
             className="flex flex-row items-center w-10"
             href="https://www.linkedin.com/in/Mhmd7ull/"
           >
             <img src={linkedin} className="mr-4 mt-4 h-10 w-10" />
-            <p className="mt-5 text-red-100">LinkedIn</p>
+            <p className="mt-5 text-xs lg:text-lg text-red-100">LinkedIn</p>
           </a>
         </div>
       </div>
