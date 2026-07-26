@@ -11,7 +11,7 @@ import mysql from "../../assets/project-src/mysql.svg";
 
 // Importing project pics
 import siakadu from "../../assets/siakadu.jpeg";
-import mygambar from "../../assets/self-photo/me.png";
+import mygambar from "../../assets/self-photo/me.webp";
 import catatB from "../../assets/catatan.png";
 
 function Home() {
