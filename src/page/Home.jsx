@@ -31,7 +31,7 @@ function Home() {
           </p>
           <a
             className="mt-4 text-sm inline-block text-gray-400 hover:underline lg:text-base"
-            href="https://drive.google.com/file/d/1oDWerDEy-yetc81ZvFDMXbpc3ueuyf9x/view?usp=sharing"
+            href="https://drive.google.com/file/d/1hgKB6B2LPtJsxXxjuNQZqCosFIlNdMVS/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
           >
