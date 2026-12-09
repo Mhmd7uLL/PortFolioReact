@@ -17,7 +17,7 @@ function NavbarBot() {
     ]
 
   return (
-    <div className="fixed bottom-5 left-1/2 self-start content-center -translate-x-1/2 w-80 h-15 bg-white/5 backdrop-blur-sm border border-red-500 z-1000 rounded rounded-full lg:hidden">
+    <div className="fixed bottom-5 left-1/2 self-start content-center -translate-x-1/2 w-80 h-15 bg-white/5 backdrop-blur-sm border border-red-500 z-1000 rounded-full lg:hidden">
       <div className="flex h-full items-center justify-center gap-10">
         {navItems.map((item) => (
     <Link
