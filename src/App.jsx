@@ -1,7 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 
 import "./App.css";
-import Particle from "./components/ParticlesBackground/ParticlesBackground.jsx";
 import Navbar from "./components/Navbar/Navbar.jsx";
 import Home from "./page/Home/Home.jsx";
 import About from "./page/About/About.jsx";
@@ -13,7 +12,6 @@ import NavBot from "./components/NavbarBot/NavbarBot.jsx";
 function App() {
   return (
     <div className="App bg-gray-900 min-h-screen relative overflow-hidden">
-      <Particle />
       <Navbar />
       <NavBot />
 
