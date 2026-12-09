@@ -1,5 +1,5 @@
-import github from "../../assets/contact/github.svg";
-import linkedin from "../../assets/contact/linkedin.svg";
+import github from "../assets/contact/github.svg";
+import linkedin from "../assets/contact/linkedin.svg";
 
 function Contact() {
   return (

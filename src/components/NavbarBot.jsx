@@ -1,10 +1,10 @@
 import { Link, useLocation } from "react-router-dom";
 
 
-import home from "../../assets/icon/home.svg";
-import about from "../../assets/icon/about.svg";
-import project from "../../assets/icon/projects.svg";
-import contact from "../../assets/icon/contact.svg";
+import home from "../assets/icon/home.svg";
+import about from "../assets/icon/about.svg";
+import project from "../assets/icon/projects.svg";
+import contact from "../assets/icon/contact.svg";
 
 function NavbarBot() {
     const location = useLocation();

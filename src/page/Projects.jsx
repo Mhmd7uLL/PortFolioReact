@@ -1,28 +1,28 @@
 // Importing assets for tech stack
-import php from "../../assets/project-src/php.svg";
-import postgre from "../../assets/project-src/postgre.png";
-import html from "../../assets/project-src/html.svg";
-import css from "../../assets/project-src/css.svg";
-import docker from "../../assets/project-src/docker.svg";
-import node from "../../assets/project-src/nodejs.svg";
-import rt from "../../assets/project-src/react.svg";
-import js from "../../assets/project-src/js.svg";
-import bs from "../../assets/project-src/bs.svg";
-import tw from "../../assets/project-src/tailwind.svg";
-import github from "../../assets/contact/github.svg";
-import ex from "../../assets/project-src/express.png";
-import git from "../../assets/project-src/git.png";
-import mysql from "../../assets/project-src/mysql.svg";
+import php from "../assets/project-src/php.svg";
+import postgre from "../assets/project-src/postgre.png";
+import html from "../assets/project-src/html.svg";
+import css from "../assets/project-src/css.svg";
+import docker from "../assets/project-src/docker.svg";
+import node from "../assets/project-src/nodejs.svg";
+import rt from "../assets/project-src/react.svg";
+import js from "../assets/project-src/js.svg";
+import bs from "../assets/project-src/bs.svg";
+import tw from "../assets/project-src/tailwind.svg";
+import github from "../assets/contact/github.svg";
+import ex from "../assets/project-src/express.png";
+import git from "../assets/project-src/git.png";
+import mysql from "../assets/project-src/mysql.svg";
 
 // Importing project pics
-import siakadu from "../../assets/siakadu.jpeg";
-import Lumora from "../../assets/lumoraTech.png";
-import Averra from "../../assets/averra.png";
-import TehTea from "../../assets/tehtea.png";
-import calc from "../../assets/calc.png";
-import tictac from "../../assets/tic-tac-toe.png";
-import porto from "../../assets/porto.png";
-import catatB from "../../assets/catatan.png";
+import siakadu from "../assets/siakadu.jpeg";
+import Lumora from "../assets/lumoraTech.png";
+import Averra from "../assets/averra.png";
+import TehTea from "../assets/tehtea.png";
+import calc from "../assets/calc.png";
+import tictac from "../assets/tic-tac-toe.png";
+import porto from "../assets/porto.png";
+import catatB from "../assets/catatan.png";
 
 function Projects() {
   return (
