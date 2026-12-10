@@ -40,7 +40,7 @@ function About() {
         </div>
 
         <div className="flex justify-center pt-10">
-          <div className="relative grid w-full max-w-[25rem] grid-cols-3 rounded-full border-2 border-red-500 p-1">
+          <div className="relative grid w-full max-w-100 grid-cols-3 rounded-full border-2 border-red-500 p-1">
             <div
               className={`absolute bottom-1 top-1 w-1/3 rounded-full bg-red-500 transition-transform duration-300 ${
                 active === "education"
