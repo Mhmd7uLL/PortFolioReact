@@ -7,9 +7,8 @@ function Navbar() {
       className="lg:block
     relative z-20
     bg-[#222]
-    px-4 py-4
+    px-6 py-4
     shadow-xl
-    sm:px-6
     lg:px-30"
     >
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between">

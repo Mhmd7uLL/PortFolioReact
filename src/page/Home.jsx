@@ -17,6 +17,8 @@ import sidoharjo from "../assets/sidoharjo.png";
 
 function Home() {
   const [showAbout, setShowAbout] = useState("summary");
+  const [selectedOption, setSelectedOption] = useState("summary");
+  const [isOpen, setIsOpen] = useState(false);
 
   return (
     <main className="px-6 flex flex-col gap-35 lg:px-30">
@@ -43,13 +45,13 @@ function Home() {
               to="/about"
               className="text-sm rounded-md border-2 border-[#169976] py-2 text-white transition duration-300 hover:cursor-pointer hover:bg-[#169976] lg:text-base"
             >
-              Get to know more about me
+              Get to know
             </Link>
             <Link
               to="/contact"
               className="text-sm rounded-md border-2 border-[#169976] py-2 text-white transition duration-300 hover:cursor-pointer hover:bg-[#169976] lg:text-base"
             >
-              Contact me
+              Contact
             </Link>
           </div>
         </div>
@@ -65,8 +67,8 @@ function Home() {
           </div>
         </div>
 
-        <div className="flex flex-row gap-5">
-          <div className="flex flex-col w-1/4">
+        <div className="flex flex-col lg:flex-row gap-5">
+          <div className="flex flex-col w-1/4 max-[768px]:hidden">
             <button
               onClick={() => setShowAbout("summary")}
               className={`block w-full border-t border-[#169976] px-5 py-5 text-start indent-0 transition-[text-indent,background-color] duration-300 ease-in-out ${
@@ -99,25 +101,68 @@ function Home() {
             </button>
             <button
               onClick={() => setShowAbout("achievement")}
-              className={`block w-full border-y border-[#169976] px-5 py-5 text-start indent-0 transition-[text-indent,background-color] duration-300 ease-in-out ${
+              className={`block w-full border-y border-[#169976] px-5 py-5 text-start transition-[text-indent,background-color] duration-300 ease-in-out ${
                 showAbout === "achievement"
-                  ? "bg-[#169976] indent-[calc(50%-3rem)]"
-                  : "hover:bg-[#169975] hover:indent-[calc(50%-3rem)]"
+                  ? "bg-[#169976] indent-[calc(50%-3.5rem)]"
+                  : "hover:bg-[#169975] hover:indent-[calc(50%-3.5rem)]"
               }`}
             >
               Achievements
             </button>
+
             <button
               onClick={() => setShowAbout("certification")}
-              className={`block w-full border-y border-[#169976] px-5 py-5 text-start indent-0 transition-[text-indent,background-color] duration-300 ease-in-out ${
+              className={`block w-full border-b border-[#169976] px-5 py-5 text-start transition-[text-indent,background-color] duration-300 ease-in-out ${
                 showAbout === "certification"
-                  ? "bg-[#169976] indent-[calc(50%-3rem)]"
-                  : "hover:bg-[#169975] hover:indent-[calc(50%-3rem)]"
+                  ? "bg-[#169976] indent-[calc(50%-3.5rem)]"
+                  : "hover:bg-[#169975] hover:indent-[calc(50%-3.5rem)]"
               }`}
             >
               Certification
             </button>
           </div>
+
+          {/* MOBILE */}
+          <div className="relative w-full lg:hidden">
+            {/* Dropdown Button */}
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              className={`flex flex-row justify-between w-full rounded-md border-x border-t text-xs border-[#169975] px-4 py-3 text-left ${
+                showAbout === selectedOption
+                  ? "bg-[#169976]"
+                  : "hover:bg-[#169975]"
+              }`}
+            >
+              <p>{selectedOption}</p>
+              <p>v</p>
+            </button>
+
+            {/* Dropdown Options */}
+            {isOpen && (
+              <div className="absolute z-10 mt-1 w-full rounded-md border border-[#169975] bg-[#222]">
+                {[
+                  "summary",
+                  "education",
+                  "experience",
+                  "achievement",
+                  "certification",
+                ].map((option) => (
+                  <button
+                    key={option}
+                    onClick={() => {
+                      setSelectedOption(option);
+                      setIsOpen(false);
+                      setShowAbout(option);
+                    }}
+                    className="block w-full px-4 py-3 text-left text-xs hover:bg-[#169975]"
+                  >
+                    {option}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
           {showAbout === "summary" && (
             <div className="w-full">
               <p className="text-justify text-xs text-gray-100 md:text-sm lg:text-base">
@@ -141,30 +186,34 @@ function Home() {
               </p>
             </div>
           )}
+
+          {/* DESKTOP LAYOUT */}
           {showAbout === "education" && (
-            <div className="w-full flex flex-col">
-              <div className="w-full grid grid-cols-3 py-5 border-y border-[#169976]">
+            <div className="w-full flex flex-col gap-5 max-[768px]:hidden">
+              <div className="w-full flex flex-row justify-between max-[768px]:flex-col max-[768px]:gap-8 px-5 py-5 border border-[#169976]">
                 <div>
                   <p>
                     June 2024 - <span className="italic">Present</span>
                   </p>
                   <p className="italic text-xs">2 years, 6 months</p>
                 </div>
-                <div className="text-center font-semibold">
+                <div className="max-[768px]:text-end text-center font-semibold flex items-center">
                   Universitas Negeri Surabaya
                 </div>
-                <div className="text-end">
+                <div className="lg:text-end">
                   <p>Teknik Informatika</p>
                   <p className="italic text-xs">Recent GPA: 3.85</p>
                 </div>
               </div>
-              <div className="w-full grid grid-cols-3 py-5 border-b border-[#169976]">
+              <div className="w-full flex flex-row justify-between max-[768px]:flex-col px-5 py-5 border border-[#169976]">
                 <div>
                   <p>July 2021 - June 2024</p>
                   <p className="italic text-xs">2 years, 11 months</p>
                 </div>
-                <div className="text-center font-semibold">SMAN 1 Lamongan</div>
-                <div className="text-end">
+                <div className="lg:text-center font-semibold">
+                  SMAN 1 Lamongan
+                </div>
+                <div className="lg:text-end">
                   <p>IPA/SCIENCE</p>
                   <p className="italic text-xs">GPA: 90.3</p>
                 </div>
@@ -172,8 +221,8 @@ function Home() {
             </div>
           )}
           {showAbout === "experience" && (
-            <div className="w-full flex flex-col">
-              <div className="w-full grid grid-cols-3 py-5 border-y border-[#169976]">
+            <div className="w-full flex flex-col gap-5 max-[768px]:hidden">
+              <div className="w-full grid grid-cols-3 py-5 px-5 border border-[#169976]">
                 <div>
                   <p>Independent Study</p>
                   <a href="" className="italic text-xs hover:text-gray-400">
@@ -188,7 +237,7 @@ function Home() {
                 </div>
                 <div className="text-end">Agu 2026 - Dec 2026</div>
               </div>
-              <div className="w-full grid grid-cols-3 py-5 border-b border-[#169976]">
+              <div className="w-full grid grid-cols-3 py-5 px-5 border border-[#169976]">
                 <div>
                   <p>Volunteer</p>
                   <a
@@ -207,8 +256,8 @@ function Home() {
             </div>
           )}
           {showAbout === "achievement" && (
-            <div className="w-full flex flex-col">
-              <div className="w-full grid grid-cols-3 py-5 border-y border-[#169976]">
+            <div className="w-full flex flex-col gap-5 max-[768px]:hidden">
+              <div className="w-full grid grid-cols-3 py-5 px-5 border border-[#169976]">
                 <div>
                   <p>Competition</p>
                   <a
@@ -224,7 +273,7 @@ function Home() {
                 </div>
                 <div className="text-end">Nov 2025</div>
               </div>
-              <div className="w-full grid grid-cols-3 py-5 border-b border-[#169976]">
+              <div className="w-full grid grid-cols-3 py-5 px-5 border border-[#169976]">
                 <div>
                   <p>Competition</p>
                   <a
@@ -243,8 +292,8 @@ function Home() {
             </div>
           )}
           {showAbout === "certification" && (
-            <div className="w-full flex flex-col">
-              <div className="w-full grid grid-cols-3 py-5 border-y border-[#169976]">
+            <div className="w-full flex flex-col max-[768px]:hidden">
+              <div className="w-full grid grid-cols-3 py-5 px-5 border border-[#169976]">
                 <div>
                   <p>Certificate of Completion</p>
                   <a
@@ -255,10 +304,134 @@ function Home() {
                   </a>
                 </div>
                 <div className="text-center w-100">
-                  <p className="font-semibold">Belajar Back-End Pemula dengan JavaScript</p>
+                  <p className="font-semibold">
+                    Belajar Back-End Pemula dengan JavaScript
+                  </p>
                   <p className="italic text-xs">Dicoding Academy</p>
                 </div>
                 <div className="text-end">May 2026</div>
+              </div>
+            </div>
+          )}
+
+          {/* MOBILE LAYOUT */}
+          {showAbout === "education" && (
+            <div className="w-full flex flex-col gap-5 lg:hidden">
+              <div className="w-full grid px-5 py-5 border border-[#169976]">
+                <div className="flex flex-row justify-between text-xs">
+                  <div>
+                    <p className="font-semibold">Universitas Negeri Surabaya</p>
+                    <p className="italic">June 2024 - Present</p>
+                  </div>
+                  <div className="text-end">
+                    <p>Teknik Informatika</p>
+                    <p className="italic">Latest GPA: 3.85</p>
+                  </div>
+                </div>
+              </div>
+              <div className="w-full grid px-5 py-5 border border-[#169976]">
+                <div className="flex flex-row justify-between text-xs">
+                  <div>
+                    <p className="font-semibold">SMAN 1 Lamongan</p>
+                    <p className="italic">July 2021 - June 2024</p>
+                  </div>
+                  <div className="text-end">
+                    <p>IPA/Science</p>
+                    <p className="italic">GPA: 90.3</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+          {showAbout === "experience" && (
+            <div className="w-full flex flex-col gap-5 lg:hidden">
+              <div className="w-full grid px-5 py-5 border border-[#169976]">
+                <div className="flex flex-row justify-between text-xs">
+                  <div>
+                    <p className="font-semibold">Infinite Learning</p>
+                    <p className="italic">UI/UX & Web Develpment Cohort</p>
+                  </div>
+                  <div className="text-end">
+                    <p>Agu 2026 - Dec 2026</p>
+                    <a href="">Credential ↗</a>
+                  </div>
+                </div>
+              </div>
+              <div className="w-full grid px-5 py-5 border border-[#169976]">
+                <div className="flex flex-row justify-between text-xs">
+                  <div>
+                    <p className="font-semibold">Mbak Mas FT UNESA</p>
+                    <p className="italic">Volunteer - Logistic Staff</p>
+                  </div>
+                  <div className="text-end">
+                    <p>Nov 2025</p>
+                    <a
+                      href="https://drive.google.com/file/d/10dB3JMp55SJ_L6R3-WLpPslvAurcunv2/view?usp=sharing"
+                      className="italic text-xs hover:text-gray-400"
+                    >
+                      Credential ↗
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+          {showAbout === "achievement" && (
+            <div className="w-full flex flex-col gap-5 lg:hidden">
+              <div className="w-full grid px-5 py-5 border border-[#169976]">
+                <div className="flex flex-row justify-between text-xs">
+                  <div>
+                    <p className="font-semibold">3rd Place UI/UX Design</p>
+                    <p className="italic">INSYFEST UBP Karawang</p>
+                  </div>
+                  <div className="text-end">
+                    <p>Nov 2025</p>
+                    <a
+                      href="https://drive.google.com/file/d/1j3BpABp2EKx2KNrIE8SoS0EOW49FqHC2/view?usp=sharing"
+                      className="italic text-xs hover:text-gray-400"
+                    >
+                      Credential ↗
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div className="w-full grid px-5 py-5 border border-[#169976]">
+                <div className="flex flex-row justify-between text-xs">
+                  <div>
+                    <p className="font-semibold">3rd Place Web Development</p>
+                    <p className="italic">SLP UNESA</p>
+                  </div>
+                  <div className="text-end">
+                    <p>July 2025</p>
+                    <a
+                      href="https://drive.google.com/file/d/100VMD2_yDQBjizEcsbzLmrxBACONuWyu/view?usp=sharing"
+                      className="italic text-xs hover:text-gray-400"
+                    >
+                      Credential ↗
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+          {showAbout === "certification" && (
+            <div className="w-full flex flex-col lg:hidden">
+              <div className="w-full grid px-5 py-5 border border-[#169976]">
+                <div className="flex flex-row justify-between text-xs">
+                  <div>
+                    <p className="font-semibold">Belajar Back-End Pemula dengan JavaScript</p>
+                    <p className="italic">Dicoding Academy</p>
+                  </div>
+                  <div className="text-end">
+                    <p>May 2026</p>
+                    <a
+                    href="https://www.dicoding.com/certificates/1OP8RVLVQZQK"
+                    className="italic text-xs hover:text-gray-400"
+                  >
+                      Credential ↗
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           )}
@@ -283,7 +456,7 @@ function Home() {
         <div className="mt-6 grid grid-cols-1 gap-6 text-white md:grid-cols-3">
           <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
             <div className="relative hover:cursor-pointer">
-              <a href="https://github.com/Mhmd7uLL/siakadu">
+              <a href="https://github.com/Mhmd7uLL/CegahScam">
                 <img src={cegahScam} className="h-auto w-full" />
                 <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
                   <h4 className="mb-2 font-bold text-white">CegahScam</h4>
@@ -330,7 +503,7 @@ function Home() {
           </div>
           <div className="overflow-hidden rounded-lg bg-gray-800 transition duration-300 hover:scale-105">
             <div className="relative hover:cursor-pointer">
-              <a href="https://github.com/Mhmd7uLL/siakadu">
+              <a href="https://github.com/Mhmd7uLL/stupenPROYEK">
                 <img src={sidoharjo} className="h-auto w-full" />
                 <div className="absolute inset-0 flex flex-col justify-end bg-black/60 p-4">
                   <h4 className="mb-2 font-bold text-white">

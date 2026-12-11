@@ -17,7 +17,7 @@ function NavbarBot() {
     ]
 
   return (
-    <div className="fixed bottom-5 left-1/2 self-start content-center -translate-x-1/2 w-80 h-15 bg-white/5 backdrop-blur-sm border border-red-500 z-1000 rounded-full lg:hidden">
+    <div className="fixed bottom-5 left-1/2 self-start content-center -translate-x-1/2 w-80 h-15 bg-white/5 backdrop-blur-sm border border-[#169976] z-1000 rounded-full lg:hidden">
       <div className="flex h-full items-center justify-center gap-10">
         {navItems.map((item) => (
     <Link
@@ -37,7 +37,7 @@ function NavbarBot() {
 
       <div
         className={`
-          absolute -bottom-2 left-1/2 h-1 rounded-full bg-white
+          absolute -bottom-2 left-1/2 h-1 rounded-full bg-[#169976]
           -translate-x-1/2 transition-all duration-300
           ${
             location.pathname === item.path
